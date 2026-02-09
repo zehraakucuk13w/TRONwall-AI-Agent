@@ -1,0 +1,12 @@
+{
+    "allowed_ips": [
+        "192.168.1.1"
+    ],
+    "allowed_paths": [
+        "/dashboard",
+        "/health-check"
+    ],
+    "trusted_users": [
+        "admin"
+    ]
+}
